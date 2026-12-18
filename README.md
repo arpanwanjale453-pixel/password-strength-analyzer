@@ -36,7 +36,7 @@ password-strength-analyzer/
 
 Clone the repository:
 
-git clone https://github.com/YOUR_USERNAME/password-strength-analyzer.git
+git clone https://github.com/arpanwanjale-pixel/password-strength-analyzer.git
 
 Navigate into the project:
 
